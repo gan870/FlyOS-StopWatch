@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- External weather APIs MUST use HTTPS; LAN IP HTTP is further restricted in code to RFC1918 private IPs only. -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">data.weather.gov.hk</domain>
+        <domain includeSubdomains="true">open-meteo.com</domain>
+    </domain-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,24 @@
+# .pio / 构建产物
+.pio/
+.pioenvs/
+.piolibdeps/
+build_host/
+*.bmp
+*.exe
+*.o
+*.bin
+*.elf
+*.lib
+*.pdb
+*.ilk
+*.obj
+
+# 工具
+.zig-cache/
+zig-out/
+tools/bin/
+
+# 编辑器的杂物
+.vscode/
+.DS_Store
+Thumbs.db
